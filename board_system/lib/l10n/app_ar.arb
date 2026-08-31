@@ -101,5 +101,17 @@
   "clearAllDataConfirm": "سيؤدي هذا إلى حذف جميع المنتجات والفئات والطلبات نهائياً. لا يمكن التراجع عن هذا الإجراء.",
   "clearAllDataSuccess": "تم مسح جميع البيانات.",
   "show7DaysChart": "7 أيام",
-  "show30DaysChart": "30 يوم"
+  "show30DaysChart": "30 يوم",
+  "notifications": "الإشعارات",
+  "noNotifications": "لا توجد إشعارات بعد",
+  "markAllRead": "تحديد الكل كمقروء",
+  "clearAllNotifications": "مسح الكل",
+  "outOfStockTitle": "{productName} نفد من المخزون",
+  "@outOfStockTitle": {
+    "placeholders": {
+      "productName": { "type": "String" }
+    }
+  },
+  "outOfStockBody": "اضغط لعرض المنتج وإعادة التخزين.",
+  "clearAllNotificationsConfirm": "هل أنت تأكد من أنك تريد مسح جميع الإشعارات؟"
 }

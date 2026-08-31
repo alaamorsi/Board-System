@@ -3,10 +3,13 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:board_system/core/core.dart';
 import '../cubit/navigation_cubit.dart';
 import '../cubit/navigation_state.dart';
+import '../../../products/presentation/cubit/products_cubit.dart';
 import '../../../products/presentation/screens/products_screen.dart';
 import '../../../orders/presentation/screens/orders_screen.dart';
 import '../../../analytics/presentation/screens/analytics_screen.dart';
 import '../../../settings/presentation/screens/settings_screen.dart';
+import '../../../notifications/presentation/cubit/notifications_cubit.dart';
+import '../../../notifications/presentation/screens/notifications_panel.dart';
 import '../widgets/app_drawer.dart';
 import '../widgets/app_sidebar.dart';
 import '../widgets/dashboard_content.dart';
@@ -19,42 +22,45 @@ class DashboardScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return BlocBuilder<NavigationCubit, NavPage>(
-      builder: (context, currentPage) {
-        return Scaffold(
-          appBar: AppBar(
-            title: Text(_pageTitle(context, currentPage)),
-            actions: [
-              IconButton(
-                icon: const Icon(Icons.notifications_outlined),
-                onPressed: () {},
-              ),
-              const SizedBox(width: 8),
-            ],
-          ),
-          drawer: SizeConfig.isMobile(context)
-              ? AppDrawer(currentPage: currentPage)
-              : null,
-          body: SafeArea(
-            top: false,
-            child: ResponsiveLayout(
-              mobile: _buildContent(currentPage),
-              tablet: Row(
-                children: [
-                  AppSidebar(expanded: false, currentPage: currentPage),
-                  Expanded(child: _buildContent(currentPage)),
-                ],
-              ),
-              desktop: Row(
-                children: [
-                  AppSidebar(expanded: true, currentPage: currentPage),
-                  Expanded(child: _buildContent(currentPage)),
-                ],
+    return BlocListener<ProductsCubit, ProductsState>(
+      listenWhen: (prev, curr) => prev.products != curr.products,
+      listener: (context, productsState) {
+        context.read<NotificationsCubit>().syncFromProducts(productsState.products);
+      },
+      child: BlocBuilder<NavigationCubit, NavPage>(
+        builder: (context, currentPage) {
+          return Scaffold(
+            appBar: AppBar(
+              title: Text(_pageTitle(context, currentPage)),
+              actions: [
+                _NotificationBell(),
+                const SizedBox(width: 8),
+              ],
+            ),
+            drawer: SizeConfig.isMobile(context)
+                ? AppDrawer(currentPage: currentPage)
+                : null,
+            body: SafeArea(
+              top: false,
+              child: ResponsiveLayout(
+                mobile: _buildContent(currentPage),
+                tablet: Row(
+                  children: [
+                    AppSidebar(expanded: false, currentPage: currentPage),
+                    Expanded(child: _buildContent(currentPage)),
+                  ],
+                ),
+                desktop: Row(
+                  children: [
+                    AppSidebar(expanded: true, currentPage: currentPage),
+                    Expanded(child: _buildContent(currentPage)),
+                  ],
+                ),
               ),
             ),
-          ),
-        );
-      },
+          );
+        },
+      ),
     );
   }
 
@@ -108,5 +114,61 @@ class DashboardScreen extends StatelessWidget {
         return t.settings;
     }
   }
+}
 
+/// Bell icon with animated unread badge.
+class _NotificationBell extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return BlocBuilder<NotificationsCubit, NotificationsState>(
+      builder: (context, state) {
+        final unread = state.unreadCount;
+        return Stack(
+          alignment: Alignment.center,
+          children: [
+            IconButton(
+              icon: AnimatedSwitcher(
+                duration: const Duration(milliseconds: 300),
+                transitionBuilder: (child, anim) =>
+                    ScaleTransition(scale: anim, child: child),
+                child: Icon(
+                  unread > 0
+                      ? Icons.notifications_active
+                      : Icons.notifications_outlined,
+                  key: ValueKey(unread > 0),
+                ),
+              ),
+              tooltip: AppLocalizations.of(context)!.notifications,
+              onPressed: () => showNotificationsPanel(context),
+            ),
+            if (unread > 0)
+              Positioned(
+                top: 6,
+                right: 6,
+                child: IgnorePointer(
+                  child: AnimatedContainer(
+                    duration: const Duration(milliseconds: 200),
+                    padding: const EdgeInsets.all(3),
+                    decoration: const BoxDecoration(
+                      color: AppColors.error,
+                      shape: BoxShape.circle,
+                    ),
+                    constraints: const BoxConstraints(minWidth: 18, minHeight: 18),
+                    child: Text(
+                      unread > 99 ? '99+' : '$unread',
+                      textAlign: TextAlign.center,
+                      style: const TextStyle(
+                        color: Colors.white,
+                        fontSize: 10,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+          ],
+        );
+      },
+    );
+  }
 }

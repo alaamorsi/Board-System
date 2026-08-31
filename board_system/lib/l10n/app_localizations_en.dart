@@ -352,4 +352,28 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get show30DaysChart => '30 Days';
+
+  @override
+  String get notifications => 'Notifications';
+
+  @override
+  String get noNotifications => 'No notifications yet';
+
+  @override
+  String get markAllRead => 'Mark all read';
+
+  @override
+  String get clearAllNotifications => 'Clear all';
+
+  @override
+  String outOfStockTitle(String productName) {
+    return '$productName is out of stock';
+  }
+
+  @override
+  String get outOfStockBody => 'Tap to view the product and restock.';
+
+  @override
+  String get clearAllNotificationsConfirm =>
+      'Are you sure you want to clear all notifications?';
 }

@@ -213,5 +213,17 @@
   "clearAllDataConfirm": "This will permanently delete all products, categories, and orders. This cannot be undone.",
   "clearAllDataSuccess": "All data cleared.",
   "show7DaysChart": "7 Days",
-  "show30DaysChart": "30 Days"
+  "show30DaysChart": "30 Days",
+  "notifications": "Notifications",
+  "noNotifications": "No notifications yet",
+  "markAllRead": "Mark all read",
+  "clearAllNotifications": "Clear all",
+  "outOfStockTitle": "{productName} is out of stock",
+  "@outOfStockTitle": {
+    "placeholders": {
+      "productName": { "type": "String" }
+    }
+  },
+  "outOfStockBody": "Tap to view the product and restock.",
+  "clearAllNotificationsConfirm": "Are you sure you want to clear all notifications?"
 }

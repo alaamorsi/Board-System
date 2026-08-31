@@ -351,4 +351,28 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get show30DaysChart => '30 يوم';
+
+  @override
+  String get notifications => 'الإشعارات';
+
+  @override
+  String get noNotifications => 'لا توجد إشعارات بعد';
+
+  @override
+  String get markAllRead => 'تحديد الكل كمقروء';
+
+  @override
+  String get clearAllNotifications => 'مسح الكل';
+
+  @override
+  String outOfStockTitle(String productName) {
+    return '$productName نفد من المخزون';
+  }
+
+  @override
+  String get outOfStockBody => 'اضغط لعرض المنتج وإعادة التخزين.';
+
+  @override
+  String get clearAllNotificationsConfirm =>
+      'هل أنت تأكد من أنك تريد مسح جميع الإشعارات؟';
 }

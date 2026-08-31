@@ -709,6 +709,48 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'30 Days'**
   String get show30DaysChart;
+
+  /// No description provided for @notifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications'**
+  String get notifications;
+
+  /// No description provided for @noNotifications.
+  ///
+  /// In en, this message translates to:
+  /// **'No notifications yet'**
+  String get noNotifications;
+
+  /// No description provided for @markAllRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark all read'**
+  String get markAllRead;
+
+  /// No description provided for @clearAllNotifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear all'**
+  String get clearAllNotifications;
+
+  /// No description provided for @outOfStockTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'{productName} is out of stock'**
+  String outOfStockTitle(String productName);
+
+  /// No description provided for @outOfStockBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap to view the product and restock.'**
+  String get outOfStockBody;
+
+  /// No description provided for @clearAllNotificationsConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to clear all notifications?'**
+  String get clearAllNotificationsConfirm;
 }
 
 class _AppLocalizationsDelegate
