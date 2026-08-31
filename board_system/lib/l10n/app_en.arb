@@ -1,0 +1,217 @@
+{
+  "@@locale": "en",
+  "appTitle": "Board System",
+  "dashboard": "Dashboard",
+  "products": "Products",
+  "orders": "Orders",
+  "analytics": "Analytics",
+  "settings": "Settings",
+  "welcomeBack": "Welcome Back 👋",
+  "dashboardSubtitle": "Here's what's happening with your store today.",
+  "todaysOrders": "Today's Orders",
+  "todaysRevenue": "Today's Revenue",
+  "lowStockItems": "Low Stock Items",
+  "totalProducts": "Total Products",
+  "recentOrders": "Recent Orders",
+  "viewAll": "View All",
+  "lowStockAlerts": "Low Stock Alerts",
+  "vsYesterday": "vs yesterday",
+  "cancel": "Cancel",
+  "save": "Save",
+  "add": "Add",
+  "delete": "Delete",
+  "editProduct": "Edit Product",
+  "deleteProduct": "Delete Product",
+  "deleteProductConfirm": "Delete \"{productName}\"?",
+  "@deleteProductConfirm": {
+    "placeholders": {
+      "productName": {
+        "type": "String"
+      }
+    }
+  },
+  "renameCategory": "Rename Category",
+  "deleteCategory": "Delete Category",
+  "addCategory": "Add Category",
+  "addProduct": "Add Product",
+  "category": "Category",
+  "product": "Product",
+  "newOrder": "New Order",
+  "allCategories": "All Categories",
+  "searchOrSelectProduct": "Search or Select Product",
+  "cartIsEmpty": "Cart is empty",
+  "submitOrder": "Submit Order",
+  "orderHash": "Order #{id}",
+  "@orderHash": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "orderItemsTime": "{itemsCount} items — {time}",
+  "@orderItemsTime": {
+    "placeholders": {
+      "itemsCount": {
+        "type": "int"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "timePrice": "{time} — {price} EGP",
+  "@timePrice": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "noRecentOrders": "No recent orders.",
+  "allStockGood": "All stock levels are good!",
+  "searchProducts": "Search products...",
+  "categoryName": "Category Name",
+  "categoryHint": "e.g., Dairy, Beverages...",
+  "productNameLabel": "Product Name",
+  "productHint": "e.g., Milk 1L",
+  "priceEgp": "Price",
+  "priceHint": "0.00",
+  "stockQuantity": "Stock Quantity",
+  "stockHint": "0",
+  "deleteCategoryConfirm": "Delete \"{categoryName}\" and all its products?",
+  "@deleteCategoryConfirm": {
+    "placeholders": {
+      "categoryName": {
+        "type": "String"
+      }
+    }
+  },
+  "priceWithCurrency": "{price} {currency}",
+  "@priceWithCurrency": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      },
+      "currency": {
+        "type": "String"
+      }
+    }
+  },
+  "noProductsInCategory": "No products in this category.",
+  "todaysOrdersCount": "Today's Orders ({count})",
+  "@todaysOrdersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noOrdersTodayYet": "No orders today yet.",
+  "tapNewOrderToCreateOne": "Tap \"New Order\" to create one.",
+  "filterCategoryOptional": "Filter Category (Optional)",
+  "qtyLabel": "Qty",
+  "quantityTimesPrice": "{quantity} × {price}",
+  "@quantityTimesPrice": {
+    "placeholders": {
+      "quantity": { "type": "int" },
+      "price": { "type": "String" }
+    }
+  },
+  "itemTotalCalculation": "{quantity} × {unitPrice} = {total}",
+  "@itemTotalCalculation": {
+    "placeholders": {
+      "quantity": { "type": "int" },
+      "unitPrice": { "type": "String" },
+      "total": { "type": "String" }
+    }
+  },
+  "totalWithPrice": "Total: {price}",
+  "@totalWithPrice": {
+    "placeholders": {
+      "price": { "type": "String" }
+    }
+  },
+  "notEnoughStock": "Not enough stock! Only {left} left.",
+  "@notEnoughStock": {
+    "placeholders": {
+      "left": { "type": "int" }
+    }
+  },
+  "productNameWithStock": "{name} ({stock} left)",
+  "@productNameWithStock": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "stock": { "type": "int" }
+    }
+  },
+  "orderSubmitted": "Order submitted — {price}",
+  "@orderSubmitted": {
+    "placeholders": {
+      "price": { "type": "String" }
+    }
+  },
+  "itemsLeft": "{count} left",
+  "@itemsLeft": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "last7Days": "Last 7 Days",
+  "last30Days": "Last 30 Days",
+  "avgDailyRevenue": "Avg Daily Revenue",
+  "last30DaysSubtitle": "Last 30 days",
+  "dailyRevenueLast7Days": "Daily Revenue — Last 7 Days",
+  "dailyRevenueLast30Days": "Daily Revenue — Last 30 Days",
+  "topSellingProductsLast30Days": "Top Selling Products — Last 30 Days",
+  "noSalesDataYet": "No sales data yet.",
+  "orderCount": "{count} orders",
+  "@orderCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "soldCount": "{count} sold",
+  "@soldCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "noCategoriesYet": "No categories yet. Add a category first, then add products.",
+  "noProductsFound": "No products found.",
+  "stockLabel": "Stock: {count}",
+  "@stockLabel": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "productDescription": "Description (Optional)",
+  "productDescriptionHint": "e.g., Full-fat milk, 1 litre carton",
+  "nameRequired": "Product name is required.",
+  "priceRequired": "Price must be greater than zero.",
+  "deleteOrderConfirm": "Delete this order? Stock will be restored.",
+  "allOrdersTab": "All Orders",
+  "todayTab": "Today",
+  "searchOrders": "Search orders...",
+  "orderStatus": "Status",
+  "statusPending": "Pending",
+  "statusCompleted": "Completed",
+  "statusCancelled": "Cancelled",
+  "languageSection": "Language",
+  "themeModeLabel": "Theme",
+  "lightTheme": "Light",
+  "darkTheme": "Dark",
+  "systemTheme": "System",
+  "currencyLabel": "Currency",
+  "lowStockThresholdLabel": "Low Stock Threshold",
+  "lowStockThresholdHint": "Items with qty ≤ this are flagged as low stock",
+  "dataManagement": "Data Management",
+  "clearAllData": "Clear All Data",
+  "clearAllDataConfirm": "This will permanently delete all products, categories, and orders. This cannot be undone.",
+  "clearAllDataSuccess": "All data cleared.",
+  "show7DaysChart": "7 Days",
+  "show30DaysChart": "30 Days"
+}
