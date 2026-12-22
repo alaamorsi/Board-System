@@ -11,6 +11,18 @@ A modern, high-performance, cross-platform management dashboard built with **Flu
 
 ---
 
+## 📸 Screenshots
+
+![Dashboard with today's orders, revenue and low-stock alerts](docs/screenshots/dashboard.png)
+
+| Analytics | Products in Arabic |
+| :-- | :-- |
+| ![Daily revenue chart and sales totals](docs/screenshots/analytics.png) | ![Product list in the right-to-left Arabic layout](docs/screenshots/products-arabic.png) |
+
+*Shown with sample data.*
+
+---
+
 ## 🌟 Key Features
 
 - 📈 **Business Analytics**: Track daily, 7-day, and 30-day revenue metrics with dynamic bar charts and top-selling product breakdowns.
@@ -64,8 +76,8 @@ lib/
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/board-system.git
-   cd board-system/board_system
+   git clone https://github.com/alaamorsi/Board-System.git
+   cd Board-System/board_system
    ```
 
 2. **Install dependencies**:
